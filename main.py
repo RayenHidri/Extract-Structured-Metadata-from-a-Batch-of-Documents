@@ -37,13 +37,13 @@ class DocumentMetadata(BaseModel):
     document_type: str = Field(..., description="Type of the document, e.g., report, article, research paper, white paper")
 
 
-def extract_metadata_from_documents(documents: List[str], model_name: str = "mixtral-8x7b-32768") -> List[dict]:
+def extract_metadata_from_documents(documents: List[str], model_name: str = "llama-3.3-70b-versatile") -> List[dict]:
     """
     Extract structured metadata from a batch of unstructured documents.
     
     Args:
         documents: List of unstructured document texts
-        model_name: Groq model to use (default: mixtral-8x7b-32768)
+        model_name: Groq model to use (default: llama-3.3-70b-versatile)
     
     Returns:
         List of dictionaries containing extracted and validated metadata

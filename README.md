@@ -80,7 +80,7 @@ pytest test_main.py --cov=main
 ## Technology Stack
 
 - **LangChain** - LLM integration and prompt management
-- **Groq** - Fast LLM inference (Mixtral 8x7B model)
+- **Groq** - Fast LLM inference (Llama 3.3 70B model)
 - **Pydantic** - Data validation and schema definition
 - **Pytest** - Unit testing framework
 
